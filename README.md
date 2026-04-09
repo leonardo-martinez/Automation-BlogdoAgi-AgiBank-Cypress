@@ -163,12 +163,6 @@ npx cypress run
 🔗 **LinkedIn:** https://www.linkedin.com/in/leonardo-martinez-marco/  
 
 
-</details>
-
----
-
-<details>
-
 
 </a>
 </details>
